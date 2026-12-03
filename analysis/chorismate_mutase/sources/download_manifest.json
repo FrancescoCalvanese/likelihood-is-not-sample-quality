@@ -1,0 +1,35 @@
+{
+  "commit": "85549bc66fa94f75dc5ba59ccbeba76430641bbf",
+  "files": [
+    {
+      "repository_path": "models/tested_models/bmDCA_params.zip",
+      "url": "https://media.githubusercontent.com/media/robertonetti/entropy-sparse-DCA/85549bc66fa94f75dc5ba59ccbeba76430641bbf/models/tested_models/bmDCA_params.zip",
+      "sha256": "e13b5ad8002f8ebad4abb96a306b09c679f65150cdd01979c4c6203f61641028",
+      "bytes": 11051443
+    },
+    {
+      "repository_path": "models/tested_models/eaDCA_params.zip",
+      "url": "https://media.githubusercontent.com/media/robertonetti/entropy-sparse-DCA/85549bc66fa94f75dc5ba59ccbeba76430641bbf/models/tested_models/eaDCA_params.zip",
+      "sha256": "9ee3cb2cc7cf2ded959667508142e73ed5e0c81ab782efdf4e5ab122e17d0977",
+      "bytes": 4840428
+    },
+    {
+      "repository_path": "models/tested_models/edDCA_params.zip",
+      "url": "https://media.githubusercontent.com/media/robertonetti/entropy-sparse-DCA/85549bc66fa94f75dc5ba59ccbeba76430641bbf/models/tested_models/edDCA_params.zip",
+      "sha256": "34c7442ae018d45a9e967aa716f2b8e576912cc74388f036648522402523ebfc",
+      "bytes": 4748886
+    },
+    {
+      "repository_path": "models/tested_models/meDCA_params.zip",
+      "url": "https://media.githubusercontent.com/media/robertonetti/entropy-sparse-DCA/85549bc66fa94f75dc5ba59ccbeba76430641bbf/models/tested_models/meDCA_params.zip",
+      "sha256": "32ca1cc2096e6bfa0fee21a287f83515d1f182c82fac6ce0d64a6d13dcc628f2",
+      "bytes": 1974891
+    },
+    {
+      "repository_path": "data/naturals/CM_130530_MC.zip",
+      "url": "https://media.githubusercontent.com/media/robertonetti/entropy-sparse-DCA/85549bc66fa94f75dc5ba59ccbeba76430641bbf/data/naturals/CM_130530_MC.zip",
+      "sha256": "76bef2dc0047cd3dcf8c3996bce6eb9c9e072ef9a86ed0bbe4af67b42fd5b017",
+      "bytes": 133606
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+                 codec  lambda (NLL bits vs code bits)  intercept  r(NLL, L) CIFAR  mean L CIFAR (bits/dim)  mean L SVHN (bits/dim)
+0                  PNG                           0.573   1151.402            0.840                    5.858                   4.512
+1  JPEG2000 (lossless)                           0.566   -251.148            0.792                    6.735                   4.968
+2      WebP (lossless)                           0.576   3166.934            0.924                    4.685                   3.379
+3     JPEG q95 (paper)                           1.269  -1784.649            0.759                    3.396                   2.691
+                                               score  AUROC CIFAR-10 (in) vs SVHN (out)  CI low  CI high
+0                                    NLL (ELBO bits)                              0.105   0.098    0.112
+1                             Typicality |NLL-<NLL>|                              0.805   0.794    0.814
+2                           eps-MSE energy E (paper)                              0.098   0.092    0.105
+3                    F = E_mse - lambda JPEG (paper)                              0.876   0.868    0.884
+4                           Complexity only -L [PNG]                              0.910   0.903    0.916
+5                            Serra S = NLL - L [PNG]                              0.855   0.847    0.863
+6                   F = NLL - lambda L, fitted [PNG]                              0.572   0.559    0.585
+7           Complexity only -L [JPEG2000 (lossless)]                              0.953   0.949    0.958
+8            Serra S = NLL - L [JPEG2000 (lossless)]                              0.952   0.948    0.956
+9   F = NLL - lambda L, fitted [JPEG2000 (lossless)]                              0.811   0.803    0.821
+10              Complexity only -L [WebP (lossless)]                              0.906   0.899    0.912
+11               Serra S = NLL - L [WebP (lossless)]                              0.901   0.893    0.907
+12      F = NLL - lambda L, fitted [WebP (lossless)]                              0.601   0.588    0.613
+13             Complexity only -L [JPEG q95 (paper)]                              0.956   0.952    0.960
+14              Serra S = NLL - L [JPEG q95 (paper)]                              0.474   0.462    0.489
+15     F = NLL - lambda L, fitted [JPEG q95 (paper)]                              0.723   0.711    0.735
+mean bpd: CIFAR 3.729 SVHN 3.007 generated 3.971
+r(E_mse, NLL) on CIFAR: 0.935

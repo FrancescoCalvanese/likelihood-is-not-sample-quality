@@ -1,0 +1,3 @@
+cifar_reference: n=4096 mean bpd=3.7293 (897s)
+generated: n=2048 mean bpd=3.9705 (367s)
+svhn: n=4096 mean bpd=3.0067 (764s)

@@ -1,0 +1,11 @@
+# Publication environment validated with Python 3.11.15.
+numpy==2.3.1
+pandas==3.0.5
+matplotlib==3.11.1
+scipy==1.16.0
+torch==2.6.0
+adabmDCA==0.7.5
+biopython==1.87
+openpyxl==3.1.5
+ipython==9.10.0
+ipykernel==7.2.0

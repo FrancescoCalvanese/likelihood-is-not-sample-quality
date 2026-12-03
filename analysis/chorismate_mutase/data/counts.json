@@ -1,0 +1,79 @@
+{
+  "datasets": [
+    {
+      "dataset": "artificial",
+      "sequences": 4628,
+      "positive": 849,
+      "negative": 3779
+    },
+    {
+      "dataset": "natural",
+      "sequences": 1130,
+      "positive": 414,
+      "negative": 716
+    }
+  ],
+  "breakdown": [
+    {
+      "paper": "Netti_et_al_2026",
+      "model": "bmDCA",
+      "sequences": 712,
+      "positive": 99,
+      "negative": 613
+    },
+    {
+      "paper": "Netti_et_al_2026",
+      "model": "eaDCA",
+      "sequences": 719,
+      "positive": 109,
+      "negative": 610
+    },
+    {
+      "paper": "Netti_et_al_2026",
+      "model": "edDCA",
+      "sequences": 504,
+      "positive": 68,
+      "negative": 436
+    },
+    {
+      "paper": "Netti_et_al_2026",
+      "model": "meDCA",
+      "sequences": 749,
+      "positive": 91,
+      "negative": 658
+    },
+    {
+      "paper": "Russ_et_al_2020",
+      "model": "bmDCA",
+      "sequences": 1618,
+      "positive": 482,
+      "negative": 1136
+    },
+    {
+      "paper": "Russ_et_al_2020",
+      "model": "natural",
+      "sequences": 1130,
+      "positive": 414,
+      "negative": 716
+    },
+    {
+      "paper": "Russ_et_al_2020",
+      "model": "profile",
+      "sequences": 326,
+      "positive": 0,
+      "negative": 326
+    }
+  ],
+  "total_sequences": 5758,
+  "total_positive": 1263,
+  "total_negative": 4495,
+  "unique_sequences": 5758,
+  "cutoff_boundary_ids": [
+    "Russ2020_natural_114",
+    "Russ2020_natural_513",
+    "Russ2020_natural_531",
+    "Russ2020_bmDCA_1514",
+    "Russ2020_bmDCA_1688",
+    "Russ2020_bmDCA_2100"
+  ]
+}

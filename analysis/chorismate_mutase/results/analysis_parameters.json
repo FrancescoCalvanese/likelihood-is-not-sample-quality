@@ -1,0 +1,12 @@
+{
+  "seed": 20261024,
+  "bins": 6,
+  "tail_fraction": 0.3333333333333333,
+  "caliper_sd": 0.1,
+  "bootstrap_resamples": 10000,
+  "primary_cohort": "Netti_DCA",
+  "score_calibration": "unweighted OLS on 1258 valid natural MSA sequences",
+  "entropy": "sum over 96 columns, 21 states, natural logarithms, T=1",
+  "matching": "within paper, generator, divergence group, temperature, regularization",
+  "p_value": "two-sided exact McNemar; Holm across 8 primary comparisons"
+}

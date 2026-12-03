@@ -1,0 +1,17 @@
+Chorismate mutase design functionality at matched local entropy and matched energy.
+(A,C) Netti 2026 designs scored with the published meDCA model in the energy–CDE
+plane. The dashed line is the natural-reference OLS fit E = λ S_loc + C, with
+S_loc the sum of site-conditional entropies in nats and F = E − λ S_loc.
+Green stars and red diamonds show lower-F and higher-F members of 16 representative
+matched pairs, chosen by evenly spaced ranks of the matched-coordinate midpoint
+without consulting activity. Matching is approximate, using
+the existing 0.10-SD caliper within generating-model and divergence-interval strata.
+(B) Active fractions among all 665 CDE-matched pairs:
+133/665 (20.0%) for lower F
+and 45/665 (6.8%) for higher F.
+(D) Fractions among all 827 energy-matched pairs:
+185/827 (22.4%) and
+42/827 (5.1%), respectively.
+Bar errors are pointwise 95% Wilson
+intervals. Displayed representative pairs illustrate the matching geometry; the
+bar denominators include every matched pair in the corresponding comparison.

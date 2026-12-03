@@ -1,0 +1,62 @@
+  Reference set Mutations  frac_nn_is_WT     E   LLR     F  Typicality |E-<E>|  Typicality |F-<F>|  dE (nearest natural / WT)  dE (5 nearest naturals)  dF (nearest natural / WT)
+0      Low-E WT       k=1            1.0  0.01  0.01  0.66                0.97                0.28                       0.69                     0.66                       0.72
+1      Low-E WT     k=2-6            1.0  0.06  0.01  0.87                0.89                0.74                       0.88                     0.84                       0.92
+2      Low-E WT    k=7-20            1.0  0.32  0.03  0.99                0.38                0.99                       0.98                     0.98                       1.00
+3   Medium-E WT       k=1            1.0  0.21  0.08  0.45                0.56                0.18                       0.69                     0.81                       0.73
+4   Medium-E WT     k=2-6            1.0  0.30  0.10  0.72                0.38                0.46                       0.86                     0.90                       0.91
+5   Medium-E WT    k=7-20            1.0  0.60  0.16  0.98                0.27                0.96                       0.98                     0.99                       1.00
+6     High-E WT       k=1            1.0  0.52  0.90  0.45                0.06                0.18                       0.61                     0.84                       0.65
+7     High-E WT     k=2-6            1.0  0.61  0.91  0.74                0.23                0.50                       0.84                     0.92                       0.90
+8     High-E WT    k=7-20            1.0  0.87  0.94  0.98                0.72                0.96                       0.97                     0.99                       0.99
+
+Natural dE_nn: mean 6.44, sd 19.42, IDR 34.60; median NN distance 13
+
+                                 quantity     value
+0                             r(E, S_loc)     0.948
+1                      r(E, gap fraction)     0.250
+2                  r(S_loc, gap fraction)     0.245
+3      partial r(E, S_loc | gap fraction)     0.944
+4                            R2 E ~ S_loc     0.898
+5                     R2 E ~ gap fraction     0.062
+6             R2 E ~ S_loc + gap fraction     0.898
+7   lambda (S_loc coefficient, joint fit)     1.372
+8                     lambda (S_loc only)     1.379
+9   n sequences with gap fraction <= 0.02  1725.000
+10     r(E, S_loc) | gap fraction <= 0.02     0.956
+11          lambda | gap fraction <= 0.02     1.396
+12  n sequences with gap fraction <= 0.05  5449.000
+13     r(E, S_loc) | gap fraction <= 0.05     0.950
+14          lambda | gap fraction <= 0.05     1.369
+
+Within-background DMS correlations (all assays)
+   protein               assay     n  spearman E  spearman F  pearson E  pearson F
+0      VIM      2ug/mL_AMP_37C  4294      -0.375      -0.379     -0.535     -0.546
+1      VIM     16ug/mL_AMP_37C  4294      -0.582      -0.572     -0.664     -0.658
+2      VIM    128ug/mL_AMP_37C  4294      -0.717      -0.698     -0.706     -0.689
+3      VIM      2ug/mL_AMP_25C  4299      -0.213      -0.213     -0.286     -0.289
+4      VIM     16ug/mL_AMP_25C  4299      -0.504      -0.501     -0.622     -0.623
+5      VIM    128ug/mL_AMP_25C  4299      -0.702      -0.682     -0.691     -0.677
+6      VIM    0.5ug/mL_CTX_37C  4294      -0.596      -0.583     -0.675     -0.667
+7      VIM      4ug/mL_CTX_37C  4294      -0.710      -0.690     -0.710     -0.690
+8      VIM  0.031ug/mL_MEM_37C  4294      -0.713      -0.688     -0.705     -0.681
+9      NDM      32.0_AMP_score  4317      -0.473      -0.463     -0.579     -0.574
+10     NDM     256.0_AMP_score  4317      -0.654      -0.634     -0.645     -0.625
+11     NDM     512.0_AMP_score  4317      -0.603      -0.587     -0.593     -0.576
+12     NDM       2.0_CTX_score  4317      -0.486      -0.473     -0.589     -0.579
+13     NDM      16.0_CTX_score  4317      -0.668      -0.644     -0.660     -0.636
+14     NDM      32.0_CTX_score  4317      -0.647      -0.621     -0.638     -0.610
+15     NDM    0.0625_MEM_score  4317      -0.649      -0.634     -0.659     -0.647
+16     NDM      0.25_MEM_score  4317      -0.681      -0.659     -0.673     -0.649
+17     NDM       0.5_MEM_score  4317      -0.652      -0.632     -0.644     -0.624
+mean |rho| E=0.590 F=0.575
+
+Pooled (VIM-2 + NDM-1) correlations, fitness centred on synonymous variants
+  condition     n  pooled pearson E  pooled spearman E  pooled pearson F  pooled spearman F  pooled pearson dE_WT  pooled spearman dE_WT  pooled pearson dF_WT  pooled spearman dF_WT
+0   AMP low  8611            -0.413             -0.303            -0.471             -0.301                -0.427                 -0.410                -0.430                 -0.406
+1   AMP mid  8611            -0.465             -0.586            -0.544             -0.578                -0.580                 -0.576                -0.573                 -0.569
+2  AMP high  8611            -0.083             -0.303            -0.190             -0.294                -0.650                 -0.657                -0.633                 -0.640
+3   CTX low  8611            -0.139             -0.203            -0.241             -0.197                -0.618                 -0.538                -0.610                 -0.524
+4   CTX mid  8611            -0.239             -0.425            -0.340             -0.413                -0.663                 -0.680                -0.643                 -0.658
+5       MEM  8611            -0.243             -0.435            -0.345             -0.422                -0.673                 -0.689                -0.652                 -0.666
+
+WT energies:  {'VIM': np.float64(306.64031982421875), 'NDM': np.float64(345.1111755371094)}  WT F: {'VIM': np.float64(-113.29223783324704), 'NDM': np.float64(-94.48313483473186)}  lambda 1.37908692429545

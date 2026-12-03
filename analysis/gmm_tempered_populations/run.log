@@ -1,0 +1,17 @@
+                                                               0                      1                      2
+setting                                      separated, balanced  separated, unbalanced  overlapping, balanced
+radius                                                      15.0                   15.0                    3.0
+true K                                                         5                      5                      5
+BIC K                                                          5                      5                      5
+band r                                                    0.6869                 0.7499                 0.4913
+band lambda                                               0.9901                 1.1549                 0.3694
+band intercept                                            1.7194                -0.4915                  9.639
+log K                                                     1.6094                 1.6094                 1.6094
+max within-macrostate sd of S_loc                            0.0                    0.0                 3.5548
+range of macrostate entropies                             5.7735                  6.513                 5.5233
+max TV P0 (no shift)                                      0.6353                 0.6056                 0.6539
+TV at T=0.5 P0 (no shift)                                 0.6353                 0.6056                 0.6539
+max TV P1 Eq.10 band (E_k, lambda S_k)                    0.0088                 0.1456                 0.4047
+TV at T=0.5 P1 Eq.10 band (E_k, lambda S_k)               0.0054                 0.0321                 0.0849
+max TV P2 Eq.10 energies only                             0.0105                 0.0053                 0.0206
+TV at T=0.5 P2 Eq.10 energies only                        0.0034                 0.0023                 0.0206

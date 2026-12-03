@@ -1,0 +1,26 @@
+     sampler  mean judge natural  mean judge corrupted  AUROC judge (natural vs word-swap)
+0  ancestral               4.589                 3.599                               0.617
+1  truncated               5.908                 4.331                               0.696
+      sampler              score  pooled Spearman(score, judge) pooled 95% CI (prompt bootstrap)  mean within-prompt Spearman
+0   ancestral                  E                         -0.308                 [-0.384, -0.236]                       -0.493
+1   ancestral              S_loc                         -0.254                 [-0.345, -0.172]                       -0.457
+2   ancestral  F (lambda fitted)                         -0.228                 [-0.264, -0.192]                       -0.240
+3   ancestral       F (lambda=1)                         -0.291                 [-0.321, -0.262]                       -0.325
+4   ancestral    Locally typical                         -0.315                 [-0.394, -0.245]                       -0.461
+5   ancestral                LLR                         -0.329                 [-0.412, -0.259]                       -0.496
+6   truncated                  E                          0.036                  [-0.058, 0.129]                       -0.230
+7   truncated              S_loc                          0.048                  [-0.057, 0.139]                       -0.244
+8   truncated  F (lambda fitted)                         -0.047                  [-0.101, 0.014]                       -0.076
+9   truncated       F (lambda=1)                         -0.064                  [-0.163, 0.046]                        0.048
+10  truncated    Locally typical                          0.025                  [-0.076, 0.121]                       -0.194
+11  truncated                LLR                         -0.039                  [-0.133, 0.054]                       -0.244
+     sampler  lambda from band  lambda implied by judge        95% CI
+0  ancestral             1.099                    0.640  [0.54, 0.73]
+1  truncated             0.786                    1.013  [0.83, 1.53]
+    group    sampler      E  S_loc  F (lambda=1)  judge_natural
+0    high  ancestral  2.521  2.525        -0.004          5.264
+1     low  ancestral  1.714  1.712         0.002          4.005
+2  medium  ancestral  2.008  2.002         0.005          4.496
+0    high  truncated  1.639  2.177        -0.538          6.862
+1     low  truncated  0.957  1.293        -0.336          5.077
+2  medium  truncated  1.271  1.651        -0.380          5.778

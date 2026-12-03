@@ -1,0 +1,22 @@
+{
+  "five_upstream_checksums": "passed",
+  "input_counts": "5758 sequences, 1263 active, unique IDs",
+  "math_bmDCA": {
+    "energy_max_absolute_error": 2.2737367544323206e-13,
+    "conditional_probability_max_absolute_error": 2.7533531010703882e-14
+  },
+  "math_meDCA": {
+    "energy_max_absolute_error": 2.8421709430404007e-13,
+    "conditional_probability_max_absolute_error": 1.354472090042691e-14
+  },
+  "math_eaDCA": {
+    "energy_max_absolute_error": 1.1368683772161603e-13,
+    "conditional_probability_max_absolute_error": 7.605027718682322e-15
+  },
+  "math_edDCA": {
+    "energy_max_absolute_error": 5.684341886080802e-14,
+    "conditional_probability_max_absolute_error": 1.1657341758564144e-14
+  },
+  "phenotype_blind_matching": "all 8 primary comparisons unchanged after label permutation",
+  "saved_pairs": "labels, source strata, disjointness, score ordering and calipers passed"
+}

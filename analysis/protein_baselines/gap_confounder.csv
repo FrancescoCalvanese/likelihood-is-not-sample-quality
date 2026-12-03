@@ -1,0 +1,16 @@
+quantity,value
+"r(E, S_loc)",0.9475771266082762
+"r(E, gap fraction)",0.24978361256420095
+"r(S_loc, gap fraction)",0.24464928759154625
+"partial r(E, S_loc | gap fraction)",0.9441792074117288
+R2 E ~ S_loc,0.8979024108711972
+R2 E ~ gap fraction,0.06239185310562285
+R2 E ~ S_loc + gap fraction,0.8982454905176227
+"lambda (S_loc coefficient, joint fit)",1.3722851739821333
+lambda (S_loc only),1.37908692429545
+n sequences with gap fraction <= 0.02,1725.0
+"r(E, S_loc) | gap fraction <= 0.02",0.9561711003963888
+lambda | gap fraction <= 0.02,1.3958246542617776
+n sequences with gap fraction <= 0.05,5449.0
+"r(E, S_loc) | gap fraction <= 0.05",0.9502872801057872
+lambda | gap fraction <= 0.05,1.3686197777016322

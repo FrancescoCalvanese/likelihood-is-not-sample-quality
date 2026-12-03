@@ -1,0 +1,3 @@
+cifar: n=4096  535s (130.7 ms/img for E+S)  mean E=95257 mean S=97378
+generated: n=2048  268s (130.7 ms/img for E+S)  mean E=103929 mean S=104035
+band on CIFAR-10 training images: lambda = 1.102, r = 0.986

@@ -1,0 +1,17 @@
+Section,Metric,Expected,Observed,Expected (2 d.p.),Observed (2 d.p.),Pass at paper precision
+Energy-entropy band,pearson_r,0.97,0.9740103147743868,0.97,0.97,True
+Energy-entropy band,lambda,0.82,0.8167864302262253,0.82,0.82,True
+Energy-entropy band,IDR_E,1.38,1.380992317112291,1.38,1.38,True
+Energy-entropy band,IDR_F,0.3,0.2961695335105595,0.3,0.3,True
+Corruption detection: low_S,AUROC_E_pooled,0.55,0.5531849103277675,0.55,0.55,True
+Corruption detection: low_S,AUROC_LLR_pooled,0.63,0.6276369133511991,0.63,0.63,True
+Corruption detection: low_S,AUROC_F_pooled,0.97,0.9694221122792551,0.97,0.97,True
+Corruption detection: low_S,AUROC_F_same_class,0.98,0.9759475218658892,0.98,0.98,True
+Corruption detection: medium_S,AUROC_E_pooled,0.8,0.8019419787096554,0.8,0.8,True
+Corruption detection: medium_S,AUROC_LLR_pooled,0.88,0.882852089922797,0.88,0.88,True
+Corruption detection: medium_S,AUROC_F_pooled,0.96,0.9593068734482876,0.96,0.96,True
+Corruption detection: medium_S,AUROC_F_same_class,0.96,0.9576063666972758,0.96,0.96,True
+Corruption detection: high_S,AUROC_E_pooled,0.98,0.9808080808080808,0.98,0.98,True
+Corruption detection: high_S,AUROC_LLR_pooled,0.94,0.9387878787878788,0.94,0.94,True
+Corruption detection: high_S,AUROC_F_pooled,0.96,0.9623905723905724,0.96,0.96,True
+Corruption detection: high_S,AUROC_F_same_class,0.96,0.9556,0.96,0.96,True

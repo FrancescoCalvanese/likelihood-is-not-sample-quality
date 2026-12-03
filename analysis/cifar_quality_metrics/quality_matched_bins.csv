@@ -1,0 +1,3 @@
+matched on,ranked by,realism: lowest-F quartile minus highest-F quartile,realism 95% CI,realism: bins with positive difference,conf: lowest-F quartile minus highest-F quartile,conf 95% CI,conf: bins with positive difference,in_manifold: lowest-F quartile minus highest-F quartile,in_manifold 95% CI,in_manifold: bins with positive difference
+S_loc (JPEG bits),F (paper),-0.007947838,"[-0.014, -0.002]",2,0.031793237,"[0.018, 0.046]",10,0.05486224233283057,"[0.022, 0.087]",8
+E (eps-MSE),F (paper),-0.008653527,"[-0.019, 0.001]",4,0.02637986,"[0.015, 0.037]",9,0.061990950226244346,"[0.015, 0.110]",7

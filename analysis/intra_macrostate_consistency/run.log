@@ -1,0 +1,14 @@
+GMM: max within-macrostate sd of S_loc: [0.0, 0.0, 3.5548]
+Profile mixture: max within-macrostate sd of S_loc: [0.0, 0.0, 0.0]
+                         domain                macrostates  n macrostates  eta^2 of S_loc on macrostates  within-macrostate Kendall tau(E,F) (weighted mean)  min tau  fraction of within pairs reordered
+0             Proteins, natural    K-means clusters (K=10)             10                          0.690                                               0.430    0.082                               0.285
+1             Proteins, natural    K-means clusters (K=50)             50                          0.874                                               0.546    0.170                               0.227
+2      Proteins, random mutants            WT families (3)              3                          0.984                                               0.931    0.925                               0.034
+3  Proteins, DMS single mutants  VIM-2 / NDM-1 backgrounds              2                          0.993                                               0.854    0.848                               0.073
+4            CIFAR-10 reference                    classes             10                          0.228                                               0.361    0.091                               0.320
+5              Text (ancestral)               prompts (60)             60                          0.455                                               0.344    0.051                               0.328
+6              Text (truncated)               prompts (60)             60                          0.630                                               0.358    0.053                               0.321
+   WT family (target E)  Spearman(E, k)  Spearman(F, k)  Spearman(S_loc, k)
+0                 140.0           0.965           0.947               0.921
+1                 200.0           0.948           0.927               0.898
+2                 260.0           0.940           0.924               0.698

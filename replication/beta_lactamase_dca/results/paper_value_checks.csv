@@ -1,0 +1,47 @@
+Section,Metric,Observed,Paper,Pass at paper precision
+Energy--entropy band,pearson_r,0.9475771266082763,0.95,True
+Energy--entropy band,lambda,1.3790869242954504,1.38,True
+Energy--entropy band,IDR_E,150.99189800000005,151.0,True
+Energy--entropy band,IDR_F,43.29848492607363,43.3,True
+Random-mutant AUROC,"Low-$E$ WT, $k=1$, AUROC($E$)",0.014935953420669577,0.01,True
+Random-mutant AUROC,"Low-$E$ WT, $k=1$, AUROC(LLR)",0.006180494905385735,0.01,True
+Random-mutant AUROC,"Low-$E$ WT, $k=1$, AUROC($F$)",0.6575982532751091,0.66,True
+Random-mutant AUROC,"Low-$E$ WT, $k=1$, AUROC($F$, $S_{loc}$-level)",0.5679078014184397,0.57,True
+Random-mutant AUROC,"Low-$E$ WT, $k=2$--$6$, AUROC($E$)",0.06355342066957788,0.06,True
+Random-mutant AUROC,"Low-$E$ WT, $k=2$--$6$, AUROC(LLR)",0.008731877729257641,0.01,True
+Random-mutant AUROC,"Low-$E$ WT, $k=2$--$6$, AUROC($F$)",0.8718282387190684,0.87,True
+Random-mutant AUROC,"Low-$E$ WT, $k=2$--$6$, AUROC($F$, $S_{loc}$-level)",0.9252482269503546,0.93,True
+Random-mutant AUROC,"Low-$E$ WT, $k=7$--$20$, AUROC($E$)",0.32476564774381367,0.32,True
+Random-mutant AUROC,"Low-$E$ WT, $k=7$--$20$, AUROC(LLR)",0.029386358910376376,0.03,True
+Random-mutant AUROC,"Low-$E$ WT, $k=7$--$20$, AUROC($F$)",0.9899284674568517,0.99,True
+Random-mutant AUROC,"Low-$E$ WT, $k=7$--$20$, AUROC($F$, $S_{loc}$-level)",0.9998480243161094,1.0,True
+Random-mutant AUROC,"Medium-$E$ WT, $k=1$, AUROC($E$)",0.21349344978165938,0.21,True
+Random-mutant AUROC,"Medium-$E$ WT, $k=1$, AUROC(LLR)",0.08409606986899563,0.08,True
+Random-mutant AUROC,"Medium-$E$ WT, $k=1$, AUROC($F$)",0.45470451237263465,0.45,True
+Random-mutant AUROC,"Medium-$E$ WT, $k=1$, AUROC($F$, $S_{loc}$-level)",0.38606965174129354,0.39,True
+Random-mutant AUROC,"Medium-$E$ WT, $k=2$--$6$, AUROC($E$)",0.3030352256186317,0.3,True
+Random-mutant AUROC,"Medium-$E$ WT, $k=2$--$6$, AUROC(LLR)",0.09700494905385736,0.1,True
+Random-mutant AUROC,"Medium-$E$ WT, $k=2$--$6$, AUROC($F$)",0.724789519650655,0.72,True
+Random-mutant AUROC,"Medium-$E$ WT, $k=2$--$6$, AUROC($F$, $S_{loc}$-level)",0.7325621890547264,0.73,True
+Random-mutant AUROC,"Medium-$E$ WT, $k=7$--$20$, AUROC($E$)",0.6017035766271575,0.6,True
+Random-mutant AUROC,"Medium-$E$ WT, $k=7$--$20$, AUROC(LLR)",0.1613175296319401,0.16,True
+Random-mutant AUROC,"Medium-$E$ WT, $k=7$--$20$, AUROC($F$)",0.9779482220835932,0.98,True
+Random-mutant AUROC,"Medium-$E$ WT, $k=7$--$20$, AUROC($F$, $S_{loc}$-level)",0.9818496801705757,0.98,True
+Random-mutant AUROC,"High-$E$ WT, $k=1$, AUROC($E$)",0.5220262008733625,0.52,True
+Random-mutant AUROC,"High-$E$ WT, $k=1$, AUROC(LLR)",0.9020844250363901,0.9,True
+Random-mutant AUROC,"High-$E$ WT, $k=1$, AUROC($F$)",0.450981077147016,0.45,True
+Random-mutant AUROC,"High-$E$ WT, $k=1$, AUROC($F$, $S_{loc}$-level)",0.5656130268199234,0.57,True
+Random-mutant AUROC,"High-$E$ WT, $k=2$--$6$, AUROC($E$)",0.6062570596797671,0.61,True
+Random-mutant AUROC,"High-$E$ WT, $k=2$--$6$, AUROC(LLR)",0.9107336244541485,0.91,True
+Random-mutant AUROC,"High-$E$ WT, $k=2$--$6$, AUROC($F$)",0.74136826783115,0.74,True
+Random-mutant AUROC,"High-$E$ WT, $k=2$--$6$, AUROC($F$, $S_{loc}$-level)",0.7779597701149426,0.78,True
+Random-mutant AUROC,"High-$E$ WT, $k=7$--$20$, AUROC($E$)",0.8652688708671241,0.87,True
+Random-mutant AUROC,"High-$E$ WT, $k=7$--$20$, AUROC(LLR)",0.9353162819713038,0.94,True
+Random-mutant AUROC,"High-$E$ WT, $k=7$--$20$, AUROC($F$)",0.9750488667082553,0.98,True
+Random-mutant AUROC,"High-$E$ WT, $k=7$--$20$, AUROC($F$, $S_{loc}$-level)",0.9877770935960591,0.99,True
+CTX-mid DMS,"$E$, VIM, Pearson r",-0.7104830298069558,-0.71,True
+CTX-mid DMS,"$E$, NDM, Pearson r",-0.6599640717791603,-0.66,True
+CTX-mid DMS,"$E$, Pooled, Pearson r",-0.18251799403548136,-0.18,True
+CTX-mid DMS,"$F$, VIM, Pearson r",-0.6900321268798597,-0.69,True
+CTX-mid DMS,"$F$, NDM, Pearson r",-0.6355935347824955,-0.64,True
+CTX-mid DMS,"$F$, Pooled, Pearson r",-0.28664661592434815,-0.29,True

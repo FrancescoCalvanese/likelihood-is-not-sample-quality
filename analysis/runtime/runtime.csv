@@ -1,0 +1,4 @@
+model,quantity,ms per sample
+"Potts/DCA (L=222, q=21), GPU",Potts energy E,0.05555989960916178
+"Potts/DCA (L=222, q=21), GPU",CDE S_loc,0.10270884984445364
+"CIFAR-10 32x32, CPU",JPEG size S_loc,0.12642312049865723

@@ -1,0 +1,3 @@
+sampler,mean judge natural,mean judge corrupted,AUROC judge (natural vs word-swap)
+ancestral,4.588545420262064,3.598855802045382,0.6165589158054104
+truncated,5.908022710677749,4.3313580285485935,0.6958479961538713

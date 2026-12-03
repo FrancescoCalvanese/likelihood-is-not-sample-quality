@@ -1,0 +1,5 @@
+quality,energy,lambda from band,lambda implied by quality,95% CI
+realism,E (eps-MSE),25.494903564872185,51.937065187579485,"[-106.8, 268.9]"
+realism,NLL (ELBO bits),1.2691604891183828,1.8355454214918765,"[1.3, 3.0]"
+conf,E (eps-MSE),25.494903564872185,28.024836274870534,"[21.2, 35.2]"
+conf,NLL (ELBO bits),1.2691604891183828,1.2155057878103546,"[0.6, 1.9]"
