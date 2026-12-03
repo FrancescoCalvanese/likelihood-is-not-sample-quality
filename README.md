@@ -14,6 +14,19 @@ F(x) = E(x) - lambda * S_loc(x),        E(x) = -log p_theta(x)
 where `S_loc` is a local-entropy proxy and `lambda` is fitted by regressing `E` on
 `S_loc` over reference data.
 
+![Sample quality at matched local entropy, for MNIST and CIFAR-10](docs/quality_matched_entropy.png)
+
+*Generated samples at matched local entropy. Within bins of `S_loc`, the samples with the
+lowest `F` (green stars, panels B and E) are cleaner and more coherent than those with the
+highest `F` (red diamonds, panels C and F), although the two groups have the same
+complexity.*
+
+![Measured activity of designed chorismate mutases at matched energy](docs/protein_activity.png)
+
+*Measured enzymatic activity of 2,684 designed chorismate mutases. Among designs matched in
+energy, those with lower `F`, which at fixed `E` means higher local entropy, are active
+25.6% of the time against 4.3% for the higher-`F` members of the same pairs.*
+
 ## Layout
 
 ```
