@@ -3,6 +3,8 @@
 Code and data for *Likelihood Is Not Sample Quality: Correcting Generative Model Scores
 for Local Entropy across Text, Images and Proteins* (AAAI-27).
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24792854.svg)](https://doi.org/10.5281/zenodo.24792854)
+
 The paper argues that the likelihood of a generative model conflates the quality of a
 sample with the local multiplicity of plausible states around it, and studies the
 entropy-corrected score
@@ -73,7 +75,7 @@ without rerunning them.
 Model parameters and image tensors above 20 MB are not kept in git. They are either
 downloaded by the scripts that need them (`analysis/chorismate_mutase/download_sources.py`,
 the Hugging Face checkpoint `google/ddpm-cifar10-32`) or available in the archived
-release that accompanies the paper. The analyses that only read cached score tables run
+release at [doi.org/10.5281/zenodo.24792854](https://doi.org/10.5281/zenodo.24792854). The analyses that only read cached score tables run
 without them.
 
 ## Requirements
