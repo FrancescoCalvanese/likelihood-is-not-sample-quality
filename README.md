@@ -105,8 +105,8 @@ Scripts that depend on another analysis say so in their module docstring.
 @inproceedings{calvanese2027likelihood,
   title     = {Likelihood Is Not Sample Quality: Correcting Generative Model Scores
                for Local Entropy across Text, Images and Proteins},
-  author    = {Calvanese, Francesco and Rosset, Lorenzo and Weigt, Martin and
-               Zamponi, Francesco and Fernandez-de-Cossio-Diaz, Jorge},
+  author    = {Calvanese, Francesco and Fernandez-de-Cossio-Diaz, Jorge and
+               Rosset, Lorenzo and Weigt, Martin and Zamponi, Francesco},
   booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
   year      = {2027}
 }
